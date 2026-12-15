@@ -1,0 +1,38 @@
+body {
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+.app-wrapper {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    height: 100vh;
+    height: 100dvh;
+    background-color: #f8f8f8;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ДЕСКТОП: центрированная колонка 960px (синхронно с TabBar) */
+@media (min-width: 768px) {
+    .app-wrapper {
+        max-width: 960px;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        margin-top: 20px;
+        margin-bottom: 20px;
+        height: calc(100dvh - 40px);
+        border-radius: 12px;
+        overflow: hidden; /* чтобы box-shadow не обрезался */
+    }
+}
+
+.app-content {
+    flex: 1;
+    overflow-y: auto;
+    padding-bottom: 60px; /* место под fixed TabBar (height: 60px) */
+    display: flex;
+    flex-direction: column;
+}
